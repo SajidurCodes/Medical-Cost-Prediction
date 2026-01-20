@@ -1,7 +1,8 @@
 # 🏥 Medical Insurance Cost Prediction
 
 An end-to-end Machine Learning project that predicts individual medical insurance costs using demographic and lifestyle data.  
-This project demonstrates **industry-standard ML practices** including preprocessing pipelines, cross-validation, hyperparameter tuning, model persistence, and deployment readiness.
+This project demonstrates **industry-standard ML practices** including preprocessing pipelines, cross-validation, hyperparameter tuning, model persistence, and deployment readiness. 
+**Live Demo:** [🚀 View App on Hugging Face Spaces](https://sajidurcodes-medical-insurance-cost-prediction.hf.space/)
 
 ---
 
